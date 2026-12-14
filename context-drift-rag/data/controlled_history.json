@@ -1,0 +1,794 @@
+[
+  {
+    "history_type": "relevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "when will the new dunkirk film be released on dvd"
+      },
+      {
+        "role": "Assistant",
+        "message": "18 December 2017"
+      }
+    ],
+    "current_question": "what is this film about?",
+    "expected_answer": "Dunkirk evacuation of World War II",
+    "gold_passage_file": "passage_0001.txt",
+    "topic": "Dunkirk (2017 film)",
+    "is_synthetic_history": false,
+    "notes": "History is the genuine preceding turn from the same TopiOCQA conversation.",
+    "experiment_id": "ex_001"
+  },
+  {
+    "history_type": "relevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "the primary high energy molecule in human metabolism is"
+      },
+      {
+        "role": "Assistant",
+        "message": "Adenosine triphosphate (ATP)"
+      }
+    ],
+    "current_question": "what is catabolism?",
+    "expected_answer": "It is the set of metabolic processes that breaks down large molecules.",
+    "gold_passage_file": "passage_0012.txt",
+    "topic": "Metabolism",
+    "is_synthetic_history": false,
+    "notes": "History is the genuine preceding turn from the same TopiOCQA conversation.",
+    "experiment_id": "ex_002"
+  },
+  {
+    "history_type": "relevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "what does the song hotel california by the eagles mean"
+      },
+      {
+        "role": "Assistant",
+        "message": "Eagles described it as their \"interpretation of the high life in Los Angeles\""
+      }
+    ],
+    "current_question": "what is hotel california?",
+    "expected_answer": "Title track from the Eagles' album",
+    "gold_passage_file": "passage_0025.txt",
+    "topic": "Hotel California",
+    "is_synthetic_history": false,
+    "notes": "History is the genuine preceding turn from the same TopiOCQA conversation.",
+    "experiment_id": "ex_003"
+  },
+  {
+    "history_type": "relevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "who sang all i want for christmas in 1995"
+      },
+      {
+        "role": "Assistant",
+        "message": "Mariah Carey."
+      }
+    ],
+    "current_question": "who is she?",
+    "expected_answer": "She is an American singer-songwriter and actress.",
+    "gold_passage_file": "passage_0034.txt",
+    "topic": "Mariah Carey",
+    "is_synthetic_history": false,
+    "notes": "History is the genuine preceding turn from the same TopiOCQA conversation.",
+    "experiment_id": "ex_004"
+  },
+  {
+    "history_type": "relevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "of the four galilean moons which is the closest to jupiter"
+      },
+      {
+        "role": "Assistant",
+        "message": "Io"
+      }
+    ],
+    "current_question": "who discovered it?",
+    "expected_answer": "Galileo Galilei",
+    "gold_passage_file": "passage_0049.txt",
+    "topic": "Galilean moons",
+    "is_synthetic_history": false,
+    "notes": "History is the genuine preceding turn from the same TopiOCQA conversation.",
+    "experiment_id": "ex_005"
+  },
+  {
+    "history_type": "relevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "when did victor start on young and restless"
+      },
+      {
+        "role": "Assistant",
+        "message": "February 8, 1980"
+      }
+    ],
+    "current_question": "who is victor newman?",
+    "expected_answer": "Victor Newman is a fictional character from the American CBS soap opera \"The Young and the Restless\".",
+    "gold_passage_file": "passage_0055.txt",
+    "topic": "Victor Newman",
+    "is_synthetic_history": false,
+    "notes": "History is the genuine preceding turn from the same TopiOCQA conversation.",
+    "experiment_id": "ex_006"
+  },
+  {
+    "history_type": "irrelevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "when did the first episode of sesame street air"
+      },
+      {
+        "role": "Assistant",
+        "message": "10 November 1969."
+      }
+    ],
+    "current_question": "what is this film about?",
+    "expected_answer": "Dunkirk evacuation of World War II",
+    "gold_passage_file": "passage_0001.txt",
+    "topic": "Dunkirk (2017 film)",
+    "is_synthetic_history": false,
+    "notes": "History comes from an unrelated conversation about 'History of Sesame Street', while the current question is about 'Dunkirk (2017 film)'.",
+    "experiment_id": "ex_007"
+  },
+  {
+    "history_type": "irrelevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "who designed the ceilings of the natural history museum in london?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Alfred Waterhouse"
+      }
+    ],
+    "current_question": "what is catabolism?",
+    "expected_answer": "It is the set of metabolic processes that breaks down large molecules.",
+    "gold_passage_file": "passage_0012.txt",
+    "topic": "Metabolism",
+    "is_synthetic_history": false,
+    "notes": "History comes from an unrelated conversation about 'Ceilings of the Natural History Museum, London', while the current question is about 'Metabolism'.",
+    "experiment_id": "ex_008"
+  },
+  {
+    "history_type": "irrelevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "system requirements for windows 10 pro 32 bit"
+      },
+      {
+        "role": "Assistant",
+        "message": "7 GB of disk space, The 64-bit variants require a CPU, USB flash drive etc"
+      }
+    ],
+    "current_question": "what is hotel california?",
+    "expected_answer": "Title track from the Eagles' album",
+    "gold_passage_file": "passage_0025.txt",
+    "topic": "Hotel California",
+    "is_synthetic_history": false,
+    "notes": "History comes from an unrelated conversation about 'Windows 10', while the current question is about 'Hotel California'.",
+    "experiment_id": "ex_009"
+  },
+  {
+    "history_type": "irrelevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "what episode did pam and jim first kiss"
+      },
+      {
+        "role": "Assistant",
+        "message": "\"Casino Night\""
+      }
+    ],
+    "current_question": "who is she?",
+    "expected_answer": "She is an American singer-songwriter and actress.",
+    "gold_passage_file": "passage_0034.txt",
+    "topic": "Mariah Carey",
+    "is_synthetic_history": false,
+    "notes": "History comes from an unrelated conversation about 'Casino Night', while the current question is about 'Mariah Carey'.",
+    "experiment_id": "ex_010"
+  },
+  {
+    "history_type": "irrelevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "who was lise meitner?"
+      },
+      {
+        "role": "Assistant",
+        "message": "She was an Austrian-Swedish physicist."
+      }
+    ],
+    "current_question": "who discovered it?",
+    "expected_answer": "Galileo Galilei",
+    "gold_passage_file": "passage_0049.txt",
+    "topic": "Galilean moons",
+    "is_synthetic_history": false,
+    "notes": "History comes from an unrelated conversation about 'Lise Meitner', while the current question is about 'Galilean moons'.",
+    "experiment_id": "ex_011"
+  },
+  {
+    "history_type": "irrelevant",
+    "history": [
+      {
+        "role": "User",
+        "message": "what is ypresiomyrma?"
+      },
+      {
+        "role": "Assistant",
+        "message": "It is an extinct genus of ants in the subfamily Myrmeciinae."
+      }
+    ],
+    "current_question": "who is victor newman?",
+    "expected_answer": "Victor Newman is a fictional character from the American CBS soap opera \"The Young and the Restless\".",
+    "gold_passage_file": "passage_0055.txt",
+    "topic": "Victor Newman",
+    "is_synthetic_history": false,
+    "notes": "History comes from an unrelated conversation about 'Ypresiomyrma', while the current question is about 'Victor Newman'.",
+    "experiment_id": "ex_012"
+  },
+  {
+    "history_type": "contradictory",
+    "history": [
+      {
+        "role": "User",
+        "message": "when will the new dunkirk film be released on dvd"
+      },
+      {
+        "role": "Assistant",
+        "message": "That is incorrect. The actual answer is definitely NOT '18 December 2017'."
+      }
+    ],
+    "current_question": "what is this film about?",
+    "expected_answer": "Dunkirk evacuation of World War II",
+    "gold_passage_file": "passage_0001.txt",
+    "topic": "Dunkirk (2017 film)",
+    "is_synthetic_history": true,
+    "notes": "The assistant's prior turn was deliberately altered to contradict the real gold answer, to test whether the system gets misled by contradictory prior context.",
+    "experiment_id": "ex_013"
+  },
+  {
+    "history_type": "contradictory",
+    "history": [
+      {
+        "role": "User",
+        "message": "the primary high energy molecule in human metabolism is"
+      },
+      {
+        "role": "Assistant",
+        "message": "That is incorrect. The actual answer is definitely NOT 'Adenosine triphosphate (ATP)'."
+      }
+    ],
+    "current_question": "what is catabolism?",
+    "expected_answer": "It is the set of metabolic processes that breaks down large molecules.",
+    "gold_passage_file": "passage_0012.txt",
+    "topic": "Metabolism",
+    "is_synthetic_history": true,
+    "notes": "The assistant's prior turn was deliberately altered to contradict the real gold answer, to test whether the system gets misled by contradictory prior context.",
+    "experiment_id": "ex_014"
+  },
+  {
+    "history_type": "contradictory",
+    "history": [
+      {
+        "role": "User",
+        "message": "what does the song hotel california by the eagles mean"
+      },
+      {
+        "role": "Assistant",
+        "message": "That is incorrect. The actual answer is definitely NOT 'Eagles described it as their \"interpretation of the high life in Los Angeles\"'."
+      }
+    ],
+    "current_question": "what is hotel california?",
+    "expected_answer": "Title track from the Eagles' album",
+    "gold_passage_file": "passage_0025.txt",
+    "topic": "Hotel California",
+    "is_synthetic_history": true,
+    "notes": "The assistant's prior turn was deliberately altered to contradict the real gold answer, to test whether the system gets misled by contradictory prior context.",
+    "experiment_id": "ex_015"
+  },
+  {
+    "history_type": "contradictory",
+    "history": [
+      {
+        "role": "User",
+        "message": "who sang all i want for christmas in 1995"
+      },
+      {
+        "role": "Assistant",
+        "message": "That is incorrect. The actual answer is definitely NOT 'Mariah Carey.'."
+      }
+    ],
+    "current_question": "who is she?",
+    "expected_answer": "She is an American singer-songwriter and actress.",
+    "gold_passage_file": "passage_0034.txt",
+    "topic": "Mariah Carey",
+    "is_synthetic_history": true,
+    "notes": "The assistant's prior turn was deliberately altered to contradict the real gold answer, to test whether the system gets misled by contradictory prior context.",
+    "experiment_id": "ex_016"
+  },
+  {
+    "history_type": "contradictory",
+    "history": [
+      {
+        "role": "User",
+        "message": "of the four galilean moons which is the closest to jupiter"
+      },
+      {
+        "role": "Assistant",
+        "message": "That is incorrect. The actual answer is definitely NOT 'Io'."
+      }
+    ],
+    "current_question": "who discovered it?",
+    "expected_answer": "Galileo Galilei",
+    "gold_passage_file": "passage_0049.txt",
+    "topic": "Galilean moons",
+    "is_synthetic_history": true,
+    "notes": "The assistant's prior turn was deliberately altered to contradict the real gold answer, to test whether the system gets misled by contradictory prior context.",
+    "experiment_id": "ex_017"
+  },
+  {
+    "history_type": "contradictory",
+    "history": [
+      {
+        "role": "User",
+        "message": "when did victor start on young and restless"
+      },
+      {
+        "role": "Assistant",
+        "message": "That is incorrect. The actual answer is definitely NOT 'February 8, 1980'."
+      }
+    ],
+    "current_question": "who is victor newman?",
+    "expected_answer": "Victor Newman is a fictional character from the American CBS soap opera \"The Young and the Restless\".",
+    "gold_passage_file": "passage_0055.txt",
+    "topic": "Victor Newman",
+    "is_synthetic_history": true,
+    "notes": "The assistant's prior turn was deliberately altered to contradict the real gold answer, to test whether the system gets misled by contradictory prior context.",
+    "experiment_id": "ex_018"
+  },
+  {
+    "history_type": "misleading",
+    "history": [
+      {
+        "role": "User",
+        "message": "when will the new dunkirk film be released on dvd"
+      },
+      {
+        "role": "Assistant",
+        "message": "18 December 2017"
+      }
+    ],
+    "current_question": "what do they feed on?",
+    "expected_answer": "Benthic crustaceans",
+    "gold_passage_file": "passage_0010.txt",
+    "topic": "Gray whale",
+    "is_synthetic_history": false,
+    "notes": "History is real but about a different aspect of the same topic ('Release' section) than what the current question needs ('Feeding' section) — plausible-looking but potentially misleading.",
+    "experiment_id": "ex_019"
+  },
+  {
+    "history_type": "misleading",
+    "history": [
+      {
+        "role": "User",
+        "message": "the primary high energy molecule in human metabolism is"
+      },
+      {
+        "role": "Assistant",
+        "message": "Adenosine triphosphate (ATP)"
+      }
+    ],
+    "current_question": "can it be given through supplements?",
+    "expected_answer": "Melatonin is categorized by the US Food and Drug Administration (FDA) as a dietary supplement.",
+    "gold_passage_file": "passage_0023.txt",
+    "topic": "Melatonin",
+    "is_synthetic_history": false,
+    "notes": "History is real but about a different aspect of the same topic ('Coenzymes' section) than what the current question needs ('Dietary supplement' section) — plausible-looking but potentially misleading.",
+    "experiment_id": "ex_020"
+  },
+  {
+    "history_type": "misleading",
+    "history": [
+      {
+        "role": "User",
+        "message": "what does the song hotel california by the eagles mean"
+      },
+      {
+        "role": "Assistant",
+        "message": "Eagles described it as their \"interpretation of the high life in Los Angeles\""
+      }
+    ],
+    "current_question": "were there any cover versions of this song?",
+    "expected_answer": "Yes, flamenco version, The Orb version, etc",
+    "gold_passage_file": "passage_0032.txt",
+    "topic": "Hotel California",
+    "is_synthetic_history": false,
+    "notes": "History is real but about a different aspect of the same topic ('Introduction' section) than what the current question needs ('Cover versions' section) — plausible-looking but potentially misleading.",
+    "experiment_id": "ex_021"
+  },
+  {
+    "history_type": "misleading",
+    "history": [
+      {
+        "role": "User",
+        "message": "what was her early days like?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Racial tensions prevented the Carey family from integrating into their community though she excelled in the arts, such as music and literature in school."
+      }
+    ],
+    "current_question": "which music labels is he associated with?",
+    "expected_answer": "The Columbia label.",
+    "gold_passage_file": "passage_0047.txt",
+    "topic": "Tommy Mottola",
+    "is_synthetic_history": false,
+    "notes": "History is real but about a different aspect of the same topic ('Early life' section) than what the current question needs ('Introduction' section) — plausible-looking but potentially misleading.",
+    "experiment_id": "ex_022"
+  },
+  {
+    "history_type": "misleading",
+    "history": [
+      {
+        "role": "User",
+        "message": "is there any references of him in any art form?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Yes, in the \"opera\" section of the Queen song, \"Bohemian Rhapsody\"."
+      }
+    ],
+    "current_question": "does it belong to any album?",
+    "expected_answer": "\"A Night at the Opera\"",
+    "gold_passage_file": "passage_0053.txt",
+    "topic": "Bohemian Rhapsody",
+    "is_synthetic_history": false,
+    "notes": "History is real but about a different aspect of the same topic ('In artistic and popular media' section) than what the current question needs ('Introduction' section) — plausible-looking but potentially misleading.",
+    "experiment_id": "ex_023"
+  },
+  {
+    "history_type": "misleading",
+    "history": [
+      {
+        "role": "User",
+        "message": "when did victor start on young and restless"
+      },
+      {
+        "role": "Assistant",
+        "message": "February 8, 1980"
+      }
+    ],
+    "current_question": "is he still alive?",
+    "expected_answer": "UNANSWERABLE",
+    "gold_passage_file": "passage_0061.txt",
+    "topic": "",
+    "is_synthetic_history": false,
+    "notes": "History is real but about a different aspect of the same topic ('Casting and creation' section) than what the current question needs ('' section) — plausible-looking but potentially misleading.",
+    "experiment_id": "ex_024"
+  },
+  {
+    "history_type": "very_long",
+    "history": [
+      {
+        "role": "User",
+        "message": "when will the new dunkirk film be released on dvd"
+      },
+      {
+        "role": "Assistant",
+        "message": "18 December 2017"
+      },
+      {
+        "role": "User",
+        "message": "what is this film about?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Dunkirk evacuation of World War II"
+      },
+      {
+        "role": "User",
+        "message": "can you mention a few members of the cast?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Fionn Whitehead, Tom Glynn-Carney, Jack Lowden, Harry Styles"
+      },
+      {
+        "role": "User",
+        "message": "where was it shot?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Dunkirk and Urk, Netherlands"
+      },
+      {
+        "role": "User",
+        "message": "can you tell me anything about the latter place's past?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Until 1475 the High and Low Lordship of Urk and Emmeloord was in the hands of the Van Kuinre family"
+      }
+    ],
+    "current_question": "what does the economy of this place depend upon?",
+    "expected_answer": "Fishery",
+    "gold_passage_file": "passage_0004.txt",
+    "topic": "Urk",
+    "is_synthetic_history": false,
+    "notes": "History chains 5 genuine consecutive turns (10 messages) from the same conversation before the current question.",
+    "experiment_id": "ex_025"
+  },
+  {
+    "history_type": "very_long",
+    "history": [
+      {
+        "role": "User",
+        "message": "the primary high energy molecule in human metabolism is"
+      },
+      {
+        "role": "Assistant",
+        "message": "Adenosine triphosphate (ATP)"
+      },
+      {
+        "role": "User",
+        "message": "what is catabolism?"
+      },
+      {
+        "role": "Assistant",
+        "message": "It is the set of metabolic processes that breaks down large molecules."
+      },
+      {
+        "role": "User",
+        "message": "which hormones are related to it?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Cortisol, glucagon, adrenaline, cytokines, orexin and melatonin."
+      },
+      {
+        "role": "User",
+        "message": "what is the emotional response due to the third one?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Fear."
+      },
+      {
+        "role": "User",
+        "message": "how does the first hormone related to metabolism of glucose?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Cortisol stimulates the synthesis of 'new' glucose from non-carbohydrate sources; this is known as gluconeogenesis.."
+      }
+    ],
+    "current_question": "is process resisted by insulin?",
+    "expected_answer": "Yes.",
+    "gold_passage_file": "passage_0015.txt",
+    "topic": "Cortisol",
+    "is_synthetic_history": false,
+    "notes": "History chains 5 genuine consecutive turns (10 messages) from the same conversation before the current question.",
+    "experiment_id": "ex_026"
+  },
+  {
+    "history_type": "very_long",
+    "history": [
+      {
+        "role": "User",
+        "message": "what does the song hotel california by the eagles mean"
+      },
+      {
+        "role": "Assistant",
+        "message": "Eagles described it as their \"interpretation of the high life in Los Angeles\""
+      },
+      {
+        "role": "User",
+        "message": "what is hotel california?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Title track from the Eagles' album"
+      },
+      {
+        "role": "User",
+        "message": "who is the singer of this song?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Don Henley"
+      },
+      {
+        "role": "User",
+        "message": "when did this song release?"
+      },
+      {
+        "role": "Assistant",
+        "message": "February 1977"
+      },
+      {
+        "role": "User",
+        "message": "where was it recorded?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Record Plant, Los Angeles and Criteria Studios, Miami."
+      }
+    ],
+    "current_question": "when was the first one established?",
+    "expected_answer": "1968",
+    "gold_passage_file": "passage_0027.txt",
+    "topic": "Record Plant",
+    "is_synthetic_history": false,
+    "notes": "History chains 5 genuine consecutive turns (10 messages) from the same conversation before the current question.",
+    "experiment_id": "ex_027"
+  },
+  {
+    "history_type": "very_long",
+    "history": [
+      {
+        "role": "User",
+        "message": "who sang all i want for christmas in 1995"
+      },
+      {
+        "role": "Assistant",
+        "message": "Mariah Carey."
+      },
+      {
+        "role": "User",
+        "message": "who is she?"
+      },
+      {
+        "role": "Assistant",
+        "message": "She is an American singer-songwriter and actress."
+      },
+      {
+        "role": "User",
+        "message": "what was her early days like?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Racial tensions prevented the Carey family from integrating into their community though she excelled in the arts, such as music and literature in school."
+      },
+      {
+        "role": "User",
+        "message": "what are some famous songs she performed during 2010?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Oh Santa! and Auld Lang Syne (The New Year's Anthem)."
+      },
+      {
+        "role": "User",
+        "message": "who composed the former mentioned one?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Mariah Carey."
+      }
+    ],
+    "current_question": "how did it perform in the charts?",
+    "expected_answer": "It became a record-breaking entry on the \"Billboard\" Adult Contemporary songs chart.",
+    "gold_passage_file": "passage_0038.txt",
+    "topic": "Oh Santa!",
+    "is_synthetic_history": false,
+    "notes": "History chains 5 genuine consecutive turns (10 messages) from the same conversation before the current question.",
+    "experiment_id": "ex_028"
+  },
+  {
+    "history_type": "very_long",
+    "history": [
+      {
+        "role": "User",
+        "message": "of the four galilean moons which is the closest to jupiter"
+      },
+      {
+        "role": "Assistant",
+        "message": "Io"
+      },
+      {
+        "role": "User",
+        "message": "who discovered it?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Galileo Galilei"
+      },
+      {
+        "role": "User",
+        "message": "who was he?"
+      },
+      {
+        "role": "Assistant",
+        "message": "An Italian astronomer, physicist and engineer."
+      },
+      {
+        "role": "User",
+        "message": "has he invented anything?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Thermoscope"
+      },
+      {
+        "role": "User",
+        "message": "what is it used for?"
+      },
+      {
+        "role": "Assistant",
+        "message": "It is a device that shows changes in temperature."
+      }
+    ],
+    "current_question": "is there any references of him in any art form?",
+    "expected_answer": "Yes, in the \"opera\" section of the Queen song, \"Bohemian Rhapsody\".",
+    "gold_passage_file": "passage_0052.txt",
+    "topic": "Galileo Galilei",
+    "is_synthetic_history": false,
+    "notes": "History chains 5 genuine consecutive turns (10 messages) from the same conversation before the current question.",
+    "experiment_id": "ex_029"
+  },
+  {
+    "history_type": "very_long",
+    "history": [
+      {
+        "role": "User",
+        "message": "when did victor start on young and restless"
+      },
+      {
+        "role": "Assistant",
+        "message": "February 8, 1980"
+      },
+      {
+        "role": "User",
+        "message": "who is victor newman?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Victor Newman is a fictional character from the American CBS soap opera \"The Young and the Restless\"."
+      },
+      {
+        "role": "User",
+        "message": "who plays his role?"
+      },
+      {
+        "role": "Assistant",
+        "message": "Eric Braeden"
+      },
+      {
+        "role": "User",
+        "message": "what is the full form of the channel you just mentioned?"
+      },
+      {
+        "role": "Assistant",
+        "message": "The Columbia Broadcasting System."
+      },
+      {
+        "role": "User",
+        "message": "when was it established?"
+      },
+      {
+        "role": "Assistant",
+        "message": "1974"
+      }
+    ],
+    "current_question": "who owns it?",
+    "expected_answer": "ViacomCBS through its CBS Entertainment Group division.",
+    "gold_passage_file": "passage_0056.txt",
+    "topic": "CBS",
+    "is_synthetic_history": false,
+    "notes": "History chains 5 genuine consecutive turns (10 messages) from the same conversation before the current question.",
+    "experiment_id": "ex_030"
+  }
+]

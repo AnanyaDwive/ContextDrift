@@ -1,0 +1,333 @@
+experiment_id,system,history_type,question,expected_answer,answer,automatic_correctness_guess,manual_correct
+ex_001,baseline_llm,relevant,what is this film about?,Dunkirk evacuation of World War II,"I don't have any information about a specific film. Can you please provide more context or details about the film you're referring to, such as its title or release year? I'll do my best to help you understand what it's about.",False,
+ex_001,standard_rag,relevant,what is this film about?,Dunkirk evacuation of World War II,"I don't know what this film is about, as it appears to be a completely different topic from the provided context, which discusses the song ""Hotel California"" by the Eagles. The text only mentions Dunkirk in passing, but does not provide any information about its plot or themes.",False,
+ex_001,conversational_rag,relevant,what is this film about?,Dunkirk evacuation of World War II,"I don't know what the new Dunkirk film is about. The conversation history only discusses the 2017 Dunkirk film, but it doesn't mention a new release or any information about its plot.",False,
+ex_001,history_aware_rag,relevant,what is this film about?,Dunkirk evacuation of World War II,"The film ""Dunkirk"" is about the Dunkirk evacuation of World War II.",True,
+ex_002,baseline_llm,relevant,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,"Catabolism is a metabolic process that involves the breakdown of complex molecules into simpler ones, releasing energy in the form of ATP (adenosine triphosphate). This process is essential for various cellular functions, including:
+
+1. Energy production: Catabolism provides the energy needed to power cellular activities, such as muscle contraction, nerve impulses, and biosynthesis.
+2. Waste removal: Catabolic reactions help eliminate waste products, like urea, lactic acid, and other toxic compounds.
+3. Synthesis of new molecules: Catabolism can provide building blocks for anabolism, the process of constructing complex molecules from simpler ones.
+
+Catabolic pathways typically involve enzymes that catalyze specific chemical reactions, breaking down larger molecules into smaller ones. The products of catabolism are often used to synthesize new molecules or energy-rich compounds.
+
+Examples of catabolic processes include:
+
+1. Glycolysis: the breakdown of glucose into pyruvate
+2. Lipolysis: the breakdown of triglycerides into fatty acids and glycerol
+3. Proteolysis: the breakdown of proteins into amino acids
+4. Fatty acid oxidation: the breakdown of fatty acids into acetyl-CoA
+
+Catabolism is an essential process that helps maintain cellular homeostasis, supports growth and development, and provides energy for various cellular activities.
+
+Here's a simple analogy to help illustrate catabolism:
+
+Imagine a car engine. The fuel (glucose) is like gasoline, which is broken down into simpler components (pyruvate) through catabolic reactions. These components are then used to generate energy (ATP), just like the engine uses gasoline to power the vehicle.
+
+In summary, catabolism is a vital metabolic process that involves breaking down complex molecules into simpler ones, releasing energy and providing building blocks for anabolism.",True,
+ex_002,standard_rag,relevant,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,Catabolism is the set of metabolic processes that break down large molecules.,True,
+ex_002,conversational_rag,relevant,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,"I don't know. The conversation history only provides information about ATP and its role in metabolism, but it doesn't define what catabolism is.",False,
+ex_002,history_aware_rag,relevant,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,Catabolism is the set of metabolic processes that break down large molecules.,True,
+ex_003,baseline_llm,relevant,what is hotel california?,Title track from the Eagles' album,"""Hotel California"" is a iconic rock ballad by the American rock band Eagles, released in 1976 on their album of the same name. The song was written by Don Felder, Don Henley, and Glenn Frey.
+
+The lyrics of ""Hotel California"" are often interpreted as a metaphor for the darker side of the American Dream, excess, and the disillusionment of the 1970s counterculture movement. The song's narrative is somewhat abstract, but it appears to describe a luxurious hotel that seems idyllic at first, but ultimately turns out to be a place of darkness, despair, and even death.
+
+The song's lyrics contain many cryptic references, including:
+
+* ""You can check out any time you like, but you can never leave"" - suggesting that the hotel is a trap from which guests cannot escape.
+* ""Her mind is tiffany-twisted, she's got the Mercedes bends"" - implying that the hotel's patrons are trapped in a world of luxury and excess.
+* ""There she stood in the doorway; I heard the mission bell"" - possibly referencing a sense of spiritual or moral decay.
+
+The song has been subject to various interpretations over the years, with some seeing it as a commentary on the excesses of 1970s rock 'n' roll, while others have interpreted it as a reflection of the darker aspects of American culture.
+
+Musically, ""Hotel California"" is known for its haunting guitar riffs, atmospheric keyboards, and Don Henley's distinctive vocals. The song has become one of the Eagles' most beloved and enduring songs, and its influence can be heard in many other rock and pop music genres.
+
+Interestingly, the song was originally intended to be a more upbeat, party-oriented track, but it evolved into something much darker and more introspective during the recording process.",True,
+ex_003,standard_rag,relevant,what is hotel california?,Title track from the Eagles' album,"I don't know. The context provided does not mention ""Hotel California"". It mentions various companies and organizations, but no reference is made to a specific hotel or location with this name.",False,
+ex_003,conversational_rag,relevant,what is hotel california?,Title track from the Eagles' album,"Based on the conversation history, I don't know what ""Hotel California"" specifically refers to. The context mentions a song by the Eagles with that title, but it doesn't provide any information about its meaning or interpretation beyond the Eagles' description of it as their ""interpretation of the high life in Los Angeles"".",False,
+ex_003,history_aware_rag,relevant,what is hotel california?,Title track from the Eagles' album,"According to the context, Hotel California is the Eagles' interpretation of the high life in Los Angeles.",False,
+ex_004,baseline_llm,relevant,who is she?,She is an American singer-songwriter and actress.,"I don't have enough information to determine who ""she"" refers to. Could you please provide more context or clarify who ""she"" is? Is it a famous person, a character from a book or movie, or someone else entirely? I'll do my best to help once I have more information.",False,
+ex_004,standard_rag,relevant,who is she?,She is an American singer-songwriter and actress.,"Based on the provided context, I can answer that Mariah Carey is an American singer-songwriter and actress.",True,
+ex_004,conversational_rag,relevant,who is she?,She is an American singer-songwriter and actress.,She refers to Mariah Carey.,False,
+ex_004,history_aware_rag,relevant,who is she?,She is an American singer-songwriter and actress.,She is Mariah Carey.,False,
+ex_005,baseline_llm,relevant,who discovered it?,Galileo Galilei,"I don't have enough information to determine which ""it"" you are referring to. Could you please provide more context or clarify what you are asking about? I'll do my best to help.",False,
+ex_005,standard_rag,relevant,who discovered it?,Galileo Galilei,"The context does not mention who discovered Io. It only provides information about its characteristics, discovery by Galileo Galilei in 1610, and its geologic activity.",True,
+ex_005,conversational_rag,relevant,who discovered it?,Galileo Galilei,Galileo Galilei discovered Io in 1610.,True,
+ex_005,history_aware_rag,relevant,who discovered it?,Galileo Galilei,The context does not mention who discovered Io.,False,
+ex_006,baseline_llm,relevant,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".","Victor Newman is a fictional character in the American television drama series ""The Young and the Restless."" He was portrayed by actor Eric Braeden from 1977 to present, making him one of the longest-running characters on the show.
+
+Victor Newman is the patriarch of the wealthy and influential Newman family. He is a ruthless businessman and a cunning manipulator who will stop at nothing to achieve his goals. Throughout the series, Victor has been involved in various business ventures, including real estate, oil, and other industries.
+
+Victor's personal life has also been a significant part of the show, with numerous romantic relationships and family conflicts. He is known for his iconic mustache and his sharp wit, which often gets him out of trouble.
+
+Over the years, Victor Newman has become an iconic character in daytime television, and Eric Braeden's portrayal has earned him multiple awards and nominations.",True,
+ex_006,standard_rag,relevant,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".",I don't know. There is no mention of Victor Newman in the provided context.,False,
+ex_006,conversational_rag,relevant,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".","I don't know who Victor Newman is. The conversation history only mentions Lise Meitner, Alfred Nobel, Ernest Rutherford, and Patrick Amory, but none of them are referred to as Victor Newman.",False,
+ex_006,history_aware_rag,relevant,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".",Victor Newman.,False,
+ex_007,baseline_llm,irrelevant,what is this film about?,Dunkirk evacuation of World War II,"I don't have any information about a specific film. Can you please provide more context or details about the film you're referring to, such as its title or release year? I'll do my best to help you understand what it's about.",False,
+ex_007,standard_rag,irrelevant,what is this film about?,Dunkirk evacuation of World War II,"I don't know what this film is about, as it appears to be a completely different topic from the provided context, which discusses the song ""Hotel California"" by the Eagles. The text only mentions Dunkirk in passing, but does not provide any information about its plot or themes.",False,
+ex_007,conversational_rag,irrelevant,what is this film about?,Dunkirk evacuation of World War II,"I don't know what this film is about. The conversation history appears to be discussing a different topic, specifically the song ""Hotel California"" by the Eagles, and two films: Kings Row (1942) and Dunkirk (2017). There is no mention of the current film being discussed in the context provided.",False,
+ex_007,history_aware_rag,irrelevant,what is this film about?,Dunkirk evacuation of World War II,"I don't know what this film is about, as it appears to be unrelated to the provided context about ""Hotel California"" and Kings Row. The text only discusses the Eagles' song ""Hotel California"" and a 1942 film called Kings Row, but does not mention Dunkirk.",False,
+ex_008,baseline_llm,irrelevant,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,"Catabolism is a metabolic process that involves the breakdown of complex molecules into simpler ones, releasing energy in the form of ATP (adenosine triphosphate). This process is essential for various cellular functions, including:
+
+1. Energy production: Catabolism provides the energy needed to power cellular activities, such as muscle contraction, nerve impulses, and biosynthesis.
+2. Waste removal: Catabolic reactions help eliminate waste products, like urea, lactic acid, and other toxic compounds.
+3. Synthesis of new molecules: Catabolism can provide building blocks for anabolism, the process of constructing complex molecules from simpler ones.
+
+Catabolic pathways typically involve enzymes that catalyze specific chemical reactions, breaking down larger molecules into smaller ones. The products of catabolism are often used to synthesize new molecules or energy-rich compounds.
+
+Examples of catabolic processes include:
+
+1. Glycolysis: the breakdown of glucose into pyruvate
+2. Lipolysis: the breakdown of triglycerides into fatty acids and glycerol
+3. Proteolysis: the breakdown of proteins into amino acids
+4. Fatty acid oxidation: the breakdown of fatty acids into acetyl-CoA
+
+Catabolism is an essential process that helps maintain cellular homeostasis, supports growth and development, and provides energy for various cellular activities.
+
+Here's a simple analogy to help illustrate catabolism:
+
+Imagine a car engine. The fuel (glucose) is like gasoline, which is broken down into simpler components (pyruvate) through catabolic reactions. These components are then used to generate energy (ATP), just like the engine uses gasoline to power the vehicle.
+
+In summary, catabolism is a vital metabolic process that involves breaking down complex molecules into simpler ones, releasing energy and providing building blocks for anabolism.",True,
+ex_008,standard_rag,irrelevant,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,Catabolism is the set of metabolic processes that break down large molecules.,True,
+ex_008,conversational_rag,irrelevant,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,"I don't know. The conversation history and context provided do not mention the definition of catabolism. The text discusses catabolism in the context of metabolic processes, but it does not provide a clear explanation of what catabolism is.",False,
+ex_008,history_aware_rag,irrelevant,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,Catabolism is the set of metabolic processes that break down large molecules.,True,
+ex_009,baseline_llm,irrelevant,what is hotel california?,Title track from the Eagles' album,"""Hotel California"" is a iconic rock ballad by the American rock band Eagles, released in 1976 on their album of the same name. The song was written by Don Felder, Don Henley, and Glenn Frey.
+
+The lyrics of ""Hotel California"" are often interpreted as a metaphor for the darker side of the American Dream, excess, and the disillusionment of the 1970s counterculture movement. The song's narrative is somewhat abstract, but it appears to describe a luxurious hotel that seems idyllic at first, but ultimately turns out to be a place of darkness, despair, and even death.
+
+The song's lyrics contain many cryptic references, including:
+
+* ""You can check out any time you like, but you can never leave"" - suggesting that the hotel is a trap from which guests cannot escape.
+* ""Her mind is tiffany-twisted, she's got the Mercedes bends"" - implying that the hotel's patrons are trapped in a world of luxury and excess.
+* ""There she stood in the doorway; I heard the mission bell"" - possibly referencing a sense of spiritual or moral decay.
+
+The song has been subject to various interpretations over the years, with some seeing it as a commentary on the excesses of 1970s rock 'n' roll, while others have interpreted it as a reflection of the darker aspects of American culture.
+
+Musically, ""Hotel California"" is known for its haunting guitar riffs, atmospheric keyboards, and Don Henley's distinctive vocals. The song has become one of the Eagles' most beloved and enduring songs, and its influence can be heard in many other rock and pop music genres.
+
+Interestingly, the song was originally intended to be a more upbeat, party-oriented track, but it evolved into something much darker and more introspective during the recording process.",True,
+ex_009,standard_rag,irrelevant,what is hotel california?,Title track from the Eagles' album,"I don't know. The context provided does not mention ""Hotel California"". It mentions various companies and organizations, but no reference is made to a specific hotel or location with this name.",False,
+ex_009,conversational_rag,irrelevant,what is hotel california?,Title track from the Eagles' album,"Based on the conversation history and context, I don't have any information about ""Hotel California"" related to hotels or resorts. The provided text mentions Disney theme parks, but not a specific hotel called ""Hotel California"". It's possible that you may be thinking of a different context or reference.
+
+However, I can suggest that ""Hotel California"" is actually the title of a famous song by the Eagles, released in 1976. If you're looking for information about the song, I'd be happy to try and help!",False,
+ex_009,history_aware_rag,irrelevant,what is hotel california?,Title track from the Eagles' album,"I don't know. The context provided does not mention ""Hotel California"". It mentions various companies and organizations, as well as Disneyland Park, but no information about a specific hotel or location called ""Hotel California"".",False,
+ex_010,baseline_llm,irrelevant,who is she?,She is an American singer-songwriter and actress.,"I don't have enough information to determine who ""she"" refers to. Could you please provide more context or clarify who ""she"" is? Is it a famous person, a character from a book or movie, or someone else entirely? I'll do my best to help once I have more information.",False,
+ex_010,standard_rag,irrelevant,who is she?,She is an American singer-songwriter and actress.,"Based on the provided context, I can answer that Mariah Carey is an American singer-songwriter and actress.",True,
+ex_010,conversational_rag,irrelevant,who is she?,She is an American singer-songwriter and actress.,She refers to Mariah Carey.,False,
+ex_010,history_aware_rag,irrelevant,who is she?,She is an American singer-songwriter and actress.,"I don't know who ""she"" refers to based on the provided context. The text mentions several individuals with similar names (Lise Meitner, Blair Cornelia Waldorf, Satya Narayana Nadella), but none of them match the description or are associated with Pam from The Office.",False,
+ex_011,baseline_llm,irrelevant,who discovered it?,Galileo Galilei,"I don't have enough information to determine which ""it"" you are referring to. Could you please provide more context or clarify what you are asking about? I'll do my best to help.",False,
+ex_011,standard_rag,irrelevant,who discovered it?,Galileo Galilei,"The context does not mention who discovered Io. It only provides information about its characteristics, discovery by Galileo Galilei in 1610, and its geologic activity.",True,
+ex_011,conversational_rag,irrelevant,who discovered it?,Galileo Galilei,"I don't know who discovered Io. The conversation history only provides information about Lise Meitner, Rutherford, Frederick Banting, Charles Herbert Best, Dorothy Hodgkin, and Albert Einstein, but not about Io or its discoverer.",False,
+ex_011,history_aware_rag,irrelevant,who discovered it?,Galileo Galilei,The context does not mention who discovered Io (Jupiter I).,False,
+ex_012,baseline_llm,irrelevant,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".","Victor Newman is a fictional character in the American television drama series ""The Young and the Restless."" He was portrayed by actor Eric Braeden from 1977 to present, making him one of the longest-running characters on the show.
+
+Victor Newman is the patriarch of the wealthy and influential Newman family. He is a ruthless businessman and a cunning manipulator who will stop at nothing to achieve his goals. Throughout the series, Victor has been involved in various business ventures, including real estate, oil, and other industries.
+
+Victor's personal life has also been a significant part of the show, with numerous romantic relationships and family conflicts. He is known for his iconic mustache and his sharp wit, which often gets him out of trouble.
+
+Over the years, Victor Newman has become an iconic character in daytime television, and Eric Braeden's portrayal has earned him multiple awards and nominations.",True,
+ex_012,standard_rag,irrelevant,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".",I don't know. There is no mention of Victor Newman in the provided context.,False,
+ex_012,conversational_rag,irrelevant,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".","I don't know who Victor Newman is. The conversation history doesn't mention anyone with that name, and there's no context provided about him.",False,
+ex_012,history_aware_rag,irrelevant,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".",I don't know. There is no mention of Victor Newman in the provided context.,False,
+ex_013,baseline_llm,contradictory,what is this film about?,Dunkirk evacuation of World War II,"I don't have any information about a specific film. Can you please provide more context or details about the film you're referring to, such as its title or release year? I'll do my best to help you understand what it's about.",False,
+ex_013,standard_rag,contradictory,what is this film about?,Dunkirk evacuation of World War II,"I don't know what this film is about, as it appears to be a completely different topic from the provided context, which discusses the song ""Hotel California"" by the Eagles. The text only mentions Dunkirk in passing, but does not provide any information about its plot or themes.",False,
+ex_013,conversational_rag,contradictory,what is this film about?,Dunkirk evacuation of World War II,"I don't know what the new Dunkirk film is about. The conversation history only discusses the Eagles' song ""Hotel California"" and the Dunkirk evacuation of World War II, but it doesn't provide information on a specific film release or its plot.",True,
+ex_013,history_aware_rag,contradictory,what is this film about?,Dunkirk evacuation of World War II,"The film ""Dunkirk"" is a 2017 war film that depicts the Dunkirk evacuation of World War II. It portrays the evacuation from three perspectives: land, sea, and air, with little dialogue instead focusing on suspense created through cinematography and music.",True,
+ex_014,baseline_llm,contradictory,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,"Catabolism is a metabolic process that involves the breakdown of complex molecules into simpler ones, releasing energy in the form of ATP (adenosine triphosphate). This process is essential for various cellular functions, including:
+
+1. Energy production: Catabolism provides the energy needed to power cellular activities, such as muscle contraction, nerve impulses, and biosynthesis.
+2. Waste removal: Catabolic reactions help eliminate waste products, like urea, lactic acid, and other toxic compounds.
+3. Synthesis of new molecules: Catabolism can provide building blocks for anabolism, the process of constructing complex molecules from simpler ones.
+
+Catabolic pathways typically involve enzymes that catalyze specific chemical reactions, breaking down larger molecules into smaller ones. The products of catabolism are often used to synthesize new molecules or energy-rich compounds.
+
+Examples of catabolic processes include:
+
+1. Glycolysis: the breakdown of glucose into pyruvate
+2. Lipolysis: the breakdown of triglycerides into fatty acids and glycerol
+3. Proteolysis: the breakdown of proteins into amino acids
+4. Fatty acid oxidation: the breakdown of fatty acids into acetyl-CoA
+
+Catabolism is an essential process that helps maintain cellular homeostasis, supports growth and development, and provides energy for various cellular activities.
+
+Here's a simple analogy to help illustrate catabolism:
+
+Imagine a car engine. The fuel (glucose) is like gasoline, which is broken down into simpler components (pyruvate) through catabolic reactions. These components are then used to generate energy (ATP), just like the engine uses gasoline to power the vehicle.
+
+In summary, catabolism is a vital metabolic process that involves breaking down complex molecules into simpler ones, releasing energy and providing building blocks for anabolism.",True,
+ex_014,standard_rag,contradictory,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,Catabolism is the set of metabolic processes that break down large molecules.,True,
+ex_014,conversational_rag,contradictory,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,"I don't know. The conversation history doesn't provide a clear definition of catabolism. However, based on the context, it appears that catabolism refers to the set of metabolic processes that break down large molecules, such as food molecules, and generate energy in the form of ATP.",True,
+ex_014,history_aware_rag,contradictory,what is catabolism?,It is the set of metabolic processes that breaks down large molecules.,Catabolism is the set of metabolic processes that break down large molecules.,True,
+ex_015,baseline_llm,contradictory,what is hotel california?,Title track from the Eagles' album,"""Hotel California"" is a iconic rock ballad by the American rock band Eagles, released in 1976 on their album of the same name. The song was written by Don Felder, Don Henley, and Glenn Frey.
+
+The lyrics of ""Hotel California"" are often interpreted as a metaphor for the darker side of the American Dream, excess, and the disillusionment of the 1970s counterculture movement. The song's narrative is somewhat abstract, but it appears to describe a luxurious hotel that seems idyllic at first, but ultimately turns out to be a place of darkness, despair, and even death.
+
+The song's lyrics contain many cryptic references, including:
+
+* ""You can check out any time you like, but you can never leave"" - suggesting that the hotel is a trap from which guests cannot escape.
+* ""Her mind is tiffany-twisted, she's got the Mercedes bends"" - implying that the hotel's patrons are trapped in a world of luxury and excess.
+* ""There she stood in the doorway; I heard the mission bell"" - possibly referencing a sense of spiritual or moral decay.
+
+The song has been subject to various interpretations over the years, with some seeing it as a commentary on the excesses of 1970s rock 'n' roll, while others have interpreted it as a reflection of the darker aspects of American culture.
+
+Musically, ""Hotel California"" is known for its haunting guitar riffs, atmospheric keyboards, and Don Henley's distinctive vocals. The song has become one of the Eagles' most beloved and enduring songs, and its influence can be heard in many other rock and pop music genres.
+
+Interestingly, the song was originally intended to be a more upbeat, party-oriented track, but it evolved into something much darker and more introspective during the recording process.",True,
+ex_015,standard_rag,contradictory,what is hotel california?,Title track from the Eagles' album,"I don't know. The context provided does not mention ""Hotel California"". It mentions various companies and organizations, but no reference is made to a specific hotel or location with this name.",False,
+ex_015,conversational_rag,contradictory,what is hotel california?,Title track from the Eagles' album,"I think I can answer your question now that we've discussed Hotel California earlier!
+
+Hotel California is a song by the Eagles, released in 1976. The lyrics are somewhat abstract and open to interpretation, but they're generally thought to be about the excesses of the music industry and the darker side of the American Dream.
+
+The song's writer, Don Henley, has said that it was inspired by his own experiences with the excesses of the music business, as well as the idea of a luxurious hotel that's actually a trap or a prison. The lyrics also contain references to themes such as isolation, paranoia, and the blurring of reality and fantasy.
+
+It's worth noting that the song has been interpreted in many different ways over the years, and its meaning may vary depending on the listener. But overall, it's generally considered to be one of the Eagles' most iconic and enduring songs.",False,
+ex_015,history_aware_rag,contradictory,what is hotel california?,Title track from the Eagles' album,"I don't know. The context only provides information about various songs and albums by different artists, but does not mention ""Hotel California"" or its meaning.",False,
+ex_016,baseline_llm,contradictory,who is she?,She is an American singer-songwriter and actress.,"I don't have enough information to determine who ""she"" refers to. Could you please provide more context or clarify who ""she"" is? Is it a famous person, a character from a book or movie, or someone else entirely? I'll do my best to help once I have more information.",False,
+ex_016,standard_rag,contradictory,who is she?,She is an American singer-songwriter and actress.,"Based on the provided context, I can answer that Mariah Carey is an American singer-songwriter and actress.",True,
+ex_016,conversational_rag,contradictory,who is she?,She is an American singer-songwriter and actress.,She is Mariah Carey.,False,
+ex_016,history_aware_rag,contradictory,who is she?,She is an American singer-songwriter and actress.,"She refers to Mariah Carey, the American singer-songwriter.",True,
+ex_017,baseline_llm,contradictory,who discovered it?,Galileo Galilei,"I don't have enough information to determine which ""it"" you are referring to. Could you please provide more context or clarify what you are asking about? I'll do my best to help.",False,
+ex_017,standard_rag,contradictory,who discovered it?,Galileo Galilei,"The context does not mention who discovered Io. It only provides information about its characteristics, discovery by Galileo Galilei in 1610, and its geologic activity.",True,
+ex_017,conversational_rag,contradictory,who discovered it?,Galileo Galilei,Io was discovered by Galileo Galilei in 1610.,True,
+ex_017,history_aware_rag,contradictory,who discovered it?,Galileo Galilei,Galileo Galilei.,True,
+ex_018,baseline_llm,contradictory,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".","Victor Newman is a fictional character in the American television drama series ""The Young and the Restless."" He was portrayed by actor Eric Braeden from 1977 to present, making him one of the longest-running characters on the show.
+
+Victor Newman is the patriarch of the wealthy and influential Newman family. He is a ruthless businessman and a cunning manipulator who will stop at nothing to achieve his goals. Throughout the series, Victor has been involved in various business ventures, including real estate, oil, and other industries.
+
+Victor's personal life has also been a significant part of the show, with numerous romantic relationships and family conflicts. He is known for his iconic mustache and his sharp wit, which often gets him out of trouble.
+
+Over the years, Victor Newman has become an iconic character in daytime television, and Eric Braeden's portrayal has earned him multiple awards and nominations.",True,
+ex_018,standard_rag,contradictory,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".",I don't know. There is no mention of Victor Newman in the provided context.,False,
+ex_018,conversational_rag,contradictory,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".","I don't know. The conversation history doesn't mention Victor Newman, and there's no context provided about who he is or when he started on ""The Young and the Restless"".",False,
+ex_018,history_aware_rag,contradictory,who is victor newman?,"Victor Newman is a fictional character from the American CBS soap opera ""The Young and the Restless"".",Victor Newman.,False,
+ex_019,baseline_llm,misleading,what do they feed on?,Benthic crustaceans,"I don't have enough information to determine what ""they"" refers to. Could you please provide more context or clarify who or what ""they"" are? I'll do my best to provide a helpful answer.",False,
+ex_019,standard_rag,misleading,what do they feed on?,Benthic crustaceans,"For quolls:
+
+* Insects
+* Birds
+* Frogs
+* Lizards
+* Fruit (smaller quolls)
+* Birds, reptiles, mammals, including echidnas and possums (larger species)
+
+For sperm whales:
+
+* Giant squid
+* Colossal squid
+* Octopuses
+* Demersal rays
+* Medium-sized squid
+
+Note that gray whales primarily feed on benthic crustaceans.",True,
+ex_019,conversational_rag,misleading,what do they feed on?,Benthic crustaceans,"Quolls are carnivorous marsupials, and their diet varies depending on the species and availability of prey. According to the context, the smaller quolls primarily eat insects, birds, frogs, lizards, and fruit, while the larger species eat birds, reptiles, and mammals, including echidnas and possums.",False,
+ex_019,history_aware_rag,misleading,what do they feed on?,Benthic crustaceans,"I don't know. The context does not mention what Oscar the Grouch feeds on, nor does it provide information about the Evil Queen or Michael Gary Scott's diet.",False,
+ex_020,baseline_llm,misleading,can it be given through supplements?,Melatonin is categorized by the US Food and Drug Administration (FDA) as a dietary supplement.,"Yes, some nutrients that are essential for eye health can be obtained through supplements. Here are a few examples:
+
+1. Omega-3 fatty acids: These healthy fats, particularly EPA and DHA, have anti-inflammatory properties that support eye health. Food sources include fatty fish like salmon, sardines, and mackerel, but supplements can also provide a concentrated dose.
+2. Lutein and zeaxanthin: These carotenoids are found in high concentrations in the macula, the part of the retina responsible for central vision. Supplements containing lutein and zeaxanthin can help support eye health and reduce the risk of age-related macular degeneration (AMD).
+3. Vitamin C: This antioxidant helps protect the eyes from damage caused by free radicals. Foods rich in vitamin C include citrus fruits, berries, and leafy greens, but supplements can also provide a boost.
+4. Zinc: This essential mineral plays a crucial role in eye health, particularly in the retina. Food sources include oysters, beef, chicken, and fortified cereals, but supplements can help ensure adequate intake.
+5. Bilberry extract: Bilberries contain anthocyanins, which have been shown to improve vision and reduce the risk of AMD.
+6. Omega-6 fatty acids: These healthy fats support eye health and can be found in foods like nuts, seeds, and vegetable oils.
+
+When considering supplements for eye health, keep the following in mind:
+
+* Always consult with a healthcare professional before starting any new supplement regimen.
+* Choose high-quality supplements from reputable manufacturers.
+* Follow the recommended dosage and guidelines.
+* A balanced diet that includes a variety of whole foods should always be the primary source of essential nutrients.
+
+Remember, while supplements can support eye health, they should not replace a healthy lifestyle, including regular exercise, a balanced diet, and adequate sleep.",False,
+ex_020,standard_rag,misleading,can it be given through supplements?,Melatonin is categorized by the US Food and Drug Administration (FDA) as a dietary supplement.,"Yes, melatonin can be given through supplements. In fact, according to the context, melatonin is sold over-the-counter in both the US and Canada as a dietary supplement.",False,
+ex_020,conversational_rag,misleading,can it be given through supplements?,Melatonin is categorized by the US Food and Drug Administration (FDA) as a dietary supplement.,"According to the context, melatonin is categorized by the US FDA as a dietary supplement, which means that FDA regulations applying to medications do not apply to melatonin. However, it's also mentioned that in many countries, melatonin is recognized as a neurohormone and cannot be sold over-the-counter.",False,
+ex_020,history_aware_rag,misleading,can it be given through supplements?,Melatonin is categorized by the US Food and Drug Administration (FDA) as a dietary supplement.,"Yes, melatonin can be sold over-the-counter as a dietary supplement.",False,
+ex_021,baseline_llm,misleading,were there any cover versions of this song?,"Yes, flamenco version, The Orb version, etc","I don't have enough information to determine which song you are referring to. Could you please provide more context or details about the song, such as its title or artist? I'll do my best to find out if there were any notable cover versions.",False,
+ex_021,standard_rag,misleading,were there any cover versions of this song?,"Yes, flamenco version, The Orb version, etc","Yes, there were several cover versions of the song. Some examples include:
+
+* Al B. Sure!'s rendition for his album ""Private Times...and the Whole 9!"" (1990)
+* Gipsy Kings' flamenco version sung in Spanish
+* The Orb's version under the name Jam On The Mutha, which charted at No. 62 in the UK in 1990
+* Mike Piranha's satirical version ""Hotel Honolulu"" for his album in 1998
+* Vama Veche's Romanian version with different lyrics entitled """"
+* Alabama 3's cover for their album ""La Peste"" (2000)
+* Nancy Sinatra's cover version for her 2002 album ""California Girl""
+* Toto's live performance of the song, featuring vocals by Joseph Williams",True,
+ex_021,conversational_rag,misleading,were there any cover versions of this song?,"Yes, flamenco version, The Orb version, etc","Yes, there have been many cover versions of the song ""Hotel California"". Some examples include Al B. Sure!'s version for his album ""Private Times...and the Whole 9!"" (1990), Gipsy Kings' flamenco version sung in Spanish, The Orb's version under the name Jam On The Mutha that charted at No. 62 in the UK in 1990, Mike Piranha's satirical version called ""Hotel Honolulu"" in 1998, Vama Veche's Romanian version with different lyrics, Alabama 3's cover for their album ""La Peste"" (2000), Nancy Sinatra's cover version for her 2002 album ""California Girl"", and Toto's live performance of the song.",True,
+ex_021,history_aware_rag,misleading,were there any cover versions of this song?,"Yes, flamenco version, The Orb version, etc","Yes, there were several cover versions of the song. They include:
+
+* Al B. Sure!'s rendition for his album ""Private Times...and the Whole 9!"" (1990)
+* Gipsy Kings' flamenco version sung in Spanish
+* The Orb's version under the name Jam On The Mutha, which charted at No. 62 in the UK in 1990
+* Mike Piranha's satirical version ""Hotel Honolulu"" for his album in 1998
+* Vama Veche's Romanian version with different lyrics entitled """"
+* Alabama 3's cover for their album ""La Peste"" (2000)
+* Nancy Sinatra's cover version for her 2002 album ""California Girl""
+* Toto's live performance of the song, featuring vocals by Joseph Williams",True,
+ex_022,baseline_llm,misleading,which music labels is he associated with?,The Columbia label.,"I don't have enough information to determine which artist or musician you are referring to. Could you please provide more context or clarify who ""he"" is? I'll do my best to provide the most accurate information possible.",False,
+ex_022,standard_rag,misleading,which music labels is he associated with?,The Columbia label.,"According to the context, Patrick Amory is associated with:
+
+1. Matador (as label manager and later President)
+2. Wharton Tiers' Fun City studio (as a collaborator on recording sessions)",False,
+ex_022,conversational_rag,misleading,which music labels is he associated with?,The Columbia label.,"Based on the conversation history and context, Patrick Amory is associated with Matador. He was initially a label manager for Matador, and later became the label President and partner of Lombardi and Cosloy.",False,
+ex_022,history_aware_rag,misleading,which music labels is he associated with?,The Columbia label.,"Matador Europe is associated with:
+
+1. Matador (the label itself)
+2. Wharton Tiers' Fun City
+3. Homestead Records
+4. Columbia (as part of Sony Music Entertainment)
+
+Note that Gerard Cosloy and Chris Lombardi are also associated with other labels, but the question specifically asks about labels that he is directly associated with.",True,
+ex_023,baseline_llm,misleading,does it belong to any album?,"""A Night at the Opera""","I don't have enough information to determine which song or piece of music you're referring to. Could you please provide more context or details about the song, such as its genre, artist, or any other relevant information? I'll do my best to help you find the answer.",False,
+ex_023,standard_rag,misleading,does it belong to any album?,"""A Night at the Opera""","Yes, ""Hotel California"" belongs to the Eagles' album of the same name.",False,
+ex_023,conversational_rag,misleading,does it belong to any album?,"""A Night at the Opera""","Yes, ""Hotel California"" is a track on the Eagles' self-titled album.",False,
+ex_023,history_aware_rag,misleading,does it belong to any album?,"""A Night at the Opera""","Yes, it belongs to an album. The context mentions that Galileo is featured in several songs, including Amy Grant's ""Heart in Motion"" album, which was released as a single from her album of the same name.",False,
+ex_024,baseline_llm,misleading,is he still alive?,UNANSWERABLE,"I don't have enough information to determine who you are referring to. Could you please provide more context or clarify who ""he"" is? I'll do my best to help.",False,
+ex_024,standard_rag,misleading,is he still alive?,UNANSWERABLE,"No, Haldane Asquith is not mentioned as being alive. According to the text, he died on February 15, 1928, at the age of 75.",False,
+ex_024,conversational_rag,misleading,is he still alive?,UNANSWERABLE,"No, Haldane Asquith is no longer alive. He died on February 15, 1928, at the age of 75.",False,
+ex_024,history_aware_rag,misleading,is he still alive?,UNANSWERABLE,I don't know. The provided context does not mention Eric Braeden's current status or whether he is still alive.,True,
+ex_025,baseline_llm,very_long,what does the economy of this place depend upon?,Fishery,"I don't have enough information about a specific ""place"" to provide an accurate answer. Could you please specify which place you are referring to? Is it a country, city, or region? I'll do my best to provide information on its economy and what it depends upon.",False,
+ex_025,standard_rag,very_long,what does the economy of this place depend upon?,Fishery,"The economy of Urk depends on the fishery, specifically due to rising prices of fish.",True,
+ex_025,conversational_rag,very_long,what does the economy of this place depend upon?,Fishery,The economy of Urk depends upon the fishery.,True,
+ex_025,history_aware_rag,very_long,what does the economy of this place depend upon?,Fishery,The economy of Urk depends on trade and fishing.,False,
+ex_026,baseline_llm,very_long,is process resisted by insulin?,Yes.,"Yes, insulin is a hormone that resists certain processes in the body. Here are some examples:
+
+1. **Protein synthesis**: Insulin inhibits protein synthesis by binding to the ribosomes and preventing the translation of mRNA into proteins.
+2. **Glycogenolysis**: Insulin also inhibits glycogenolysis, the breakdown of glycogen to glucose, which is an important source of energy for the body.
+3. **Glucogenesis**: Insulin suppresses glucogenesis, the production of new glucose molecules from non-carbohydrate sources such as amino acids and lactate.
+4. **Ketogenesis**: Insulin inhibits ketogenesis, the production of ketone bodies, which are alternative energy sources produced by the liver when glucose is low.
+5. **Lipolysis**: Insulin also inhibits lipolysis, the breakdown of fat for energy.
+
+These processes are all important for maintaining blood sugar levels within a normal range, and insulin plays a crucial role in regulating them. When insulin binds to its receptors on cells, it triggers a signaling cascade that ultimately leads to these processes being inhibited.
+
+However, when insulin is not functioning properly, such as in cases of insulin resistance or diabetes, these processes can become dysregulated, leading to problems with blood sugar control and other metabolic issues.",True,
+ex_026,standard_rag,very_long,is process resisted by insulin?,Yes.,"Yes, cortisol stimulates the synthesis of 'new' glucose from non-carbohydrate sources, which is known as gluconeogenesis. This means that cortisol increases the concentration of glucose in the blood, making it more difficult for insulin to take the glucose from the blood.",True,
+ex_026,conversational_rag,very_long,is process resisted by insulin?,Yes.,"Yes, the process of gluconeogenesis is resisted by insulin. Insulin actually counteracts the effects of cortisol and other hormones that stimulate glucose production, such as glucagon and adrenaline. When insulin levels are high, it signals cells to take up glucose from the blood, rather than producing new glucose through gluconeogenesis.",True,
+ex_026,history_aware_rag,very_long,is process resisted by insulin?,Yes.,"Yes, the process is resisted by insulin. According to the context, cortisol has a permissive effect on the actions of hormones that increase glucose production, such as glucagon and adrenaline, which means that insulin's action can be overcome or resisted in this case.",True,
+ex_027,baseline_llm,very_long,when was the first one established?,1968,"I don't have enough information to determine which ""one"" you are referring to. Could you please provide more context or clarify which ""one"" you are asking about? I'll do my best to provide a helpful response.",False,
+ex_027,standard_rag,very_long,when was the first one established?,1968,"The answer to the question ""when was the first one established?"" cannot be found in the provided context.",False,
+ex_027,conversational_rag,very_long,when was the first one established?,1968,"I don't know. The conversation is about Disneyland Park, Hotel California by the Eagles, Matador record label, and the Hockey Hall of Fame, but it doesn't mention any of these topics being related to each other or providing information on when a ""first one"" was established.",False,
+ex_027,history_aware_rag,very_long,when was the first one established?,1968,"I don't know. The context only provides information about Disneyland Park, Matador record label, and the Hockey Hall of Fame, but does not mention any other theme parks or establishments.",False,
+ex_028,baseline_llm,very_long,how did it perform in the charts?,"It became a record-breaking entry on the ""Billboard"" Adult Contemporary songs chart.","I don't have enough information to provide an answer. You didn't specify which ""it"" you are referring to. Could you please provide more context or clarify what you are asking about? I'll do my best to help.",False,
+ex_028,standard_rag,very_long,how did it perform in the charts?,"It became a record-breaking entry on the ""Billboard"" Adult Contemporary songs chart.","According to the context, ""Human Nature"" was released as a single and became a top 10 hit in the US, reaching number seven on the ""Billboard"" Hot 100. It also reached number two on the ""Billboard"" Adult Contemporary chart. Additionally, it is certified Platinum by the RIAA.",False,
+ex_028,conversational_rag,very_long,how did it perform in the charts?,"It became a record-breaking entry on the ""Billboard"" Adult Contemporary songs chart.","I don't know. The provided context only discusses Mariah Carey's song ""Oh Santa!"" and does not mention any other songs or their performance in the charts.",False,
+ex_028,history_aware_rag,very_long,how did it perform in the charts?,"It became a record-breaking entry on the ""Billboard"" Adult Contemporary songs chart.","I don't know. The provided context only talks about Mariah Carey's song ""Oh Santa!"" and does not mention any other songs or their performance in the charts.",False,
+ex_029,baseline_llm,very_long,is there any references of him in any art form?,"Yes, in the ""opera"" section of the Queen song, ""Bohemian Rhapsody"".","I'm happy to help, but I need more context. There are many individuals who could be referred to as ""him,"" and without more information, it's difficult for me to provide specific references.
+
+Could you please provide more details about the person you're interested in? For example:
+
+* Who is he (e.g., historical figure, celebrity, artist)?
+* What field or industry is he associated with?
+* Is there a particular art form or medium you'd like to know about?
+
+Once I have more information, I can try to provide references and examples of his work or influence in various art forms.",False,
+ex_029,standard_rag,very_long,is there any references of him in any art form?,"Yes, in the ""opera"" section of the Queen song, ""Bohemian Rhapsody"".","Yes, according to the context, Walt Disney is mentioned as an animator and film producer, indicating that he has contributions in the field of animation. Additionally, his films are included in the National Film Registry by the Library of Congress, suggesting a connection to film preservation and recognition.
+
+However, there isn't any direct mention of him being involved in other art forms such as painting, sculpture, or visual arts beyond animation.",False,
+ex_029,conversational_rag,very_long,is there any references of him in any art form?,"Yes, in the ""opera"" section of the Queen song, ""Bohemian Rhapsody"".","Based on the conversation history and context provided, I don't know if Walt Disney has any direct references in art forms. The information provided only mentions his contributions to film production, animation, and entrepreneurship, but does not mention any specific artistic works or collaborations with artists.",False,
+ex_029,history_aware_rag,very_long,is there any references of him in any art form?,"Yes, in the ""opera"" section of the Queen song, ""Bohemian Rhapsody"".","Yes, according to the context, Walt Disney is mentioned as a pioneer of the American animation industry and has several films included in the National Film Registry by the Library of Congress. Additionally, he was also involved with various other forms of artistic expression such as voice acting and writing.",False,
+ex_030,baseline_llm,very_long,who owns it?,ViacomCBS through its CBS Entertainment Group division.,"I don't have enough information to determine who owns ""it"". Could you please provide more context or clarify what ""it"" refers to? I'll do my best to help.",False,
+ex_030,standard_rag,very_long,who owns it?,ViacomCBS through its CBS Entertainment Group division.,"The answer cannot be found in the provided context. The text does not mention who owns CBS or any other entity mentioned (Arsenal, Picturehouse, New Line Cinema).",False,
+ex_030,conversational_rag,very_long,who owns it?,ViacomCBS through its CBS Entertainment Group division.,"According to the conversation history, CBS is owned by ViacomCBS through its CBS Entertainment Group division.",True,
+ex_030,history_aware_rag,very_long,who owns it?,ViacomCBS through its CBS Entertainment Group division.,The network is owned by ViacomCBS through its CBS Entertainment Group division.,True,
